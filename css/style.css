@@ -1,0 +1,18 @@
+ /* font-family: "Gravitas One", serif; */
+/* font-family: "Badeen Display", system-ui; */
+
+ /* Default height for small devices */
+    #intro-example {
+      height: 400px;
+    }
+
+    /* Height for devices larger than 992px */
+    @media (min-width: 992px) {
+      #intro-example {
+        height: 600px;
+      }
+    }
+
+    .adel a:hover{
+        color: black;
+    }
